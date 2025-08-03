@@ -1,0 +1,5 @@
+region         = "ap-southeast-1"
+access_key     = "AKI******************"
+secret_key     = "QH5***************************"
+instance_type  = "t2.micro"
+instance_name  = "Terraform-DevOps-Engineering-Digital-Skola"
